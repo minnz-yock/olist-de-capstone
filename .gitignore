@@ -218,3 +218,17 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+.DS_Store
+.DS_Store
+sql/.DS_Store
+
+# secrets
+.env
+
+# virtual environment
+.venv/
+
+# logs and Python cache
+*.log
+__pycache__
